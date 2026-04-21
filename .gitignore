@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Pruned model output (8 GB; on Hugging Face: ugonfor/gemma-4-E2B-it-en)
+gemma-4-E2B-it-en/
+
+# Local caches
+.hf_cache/
+.cache/

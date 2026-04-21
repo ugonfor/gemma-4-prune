@@ -1,0 +1,14 @@
+[project]
+name = "gemma-4-prune"
+version = "0.1.0"
+description = "English-only vocabulary prune of google/gemma-4-E2B-it"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.13.0",
+    "huggingface-hub>=1.11.0",
+    "torch>=2.11.0",
+    "transformers>=5.5.4",
+]
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu128"
